@@ -1,0 +1,31 @@
+# Franja horaria de reuniones
+
+Frecuencia de reuniones: tres veces por semana.
+Día(s): lunes, miércoles y viernes.
+Hora(s): 7:30 pm
+Lugar: Virtual a través de Microsoft Teams
+
+# Acuerdos de equipo
+
+* Informar cuando se tiene un bloqueo, para encontrar una solución de forma temprana entre todos los integrantes del equipo.
+* Informar si no puede asistir a las reuniones estipuladas por el equipo
+* Planificar en la primera reunión de la semana las actividades que se ejecutarán durante la semana, asignando responsables.
+* Distribuir de forma equitativa entre los integrantes del equipo los trabajos de la semana.
+* Cada feature asignado a una persona debe incluir pruebas unitarias antes de ser considerado completo. 
+
+# Reuniones Lunes
+## Semana 1
+
+## Semana 2
+
+## Semana 3
+
+## Semana 4
+
+## Semana 5
+
+## Semana 6
+
+## Semana 7
+
+## Semana 8
