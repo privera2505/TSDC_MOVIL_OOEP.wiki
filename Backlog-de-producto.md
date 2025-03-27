@@ -1,5 +1,7 @@
 # Backlog de producto
 
+[Link Tablero](https://github.com/users/privera2505/projects/1/views/1)
+
 | Id    | Nombre                                        | Resumen                                                                                     |
 |-------|-----------------------------------------------|----------------------------------------------------------------------------------------------|
 | HU01  | Consultar catálogo de álbumes                | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
