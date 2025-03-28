@@ -3,7 +3,7 @@
 **Maestría en Ingeniería de Software**<br/>
 **Ingeniería de Software para Aplicaciones Móviles**
 
-## Integrantes:
+## Integrantes
 
 |Nombres|Correo Uniandes|
 |---|---|
@@ -12,14 +12,14 @@
 |Omar Andrés Pava Perez|o.pava@uniandes.edu.co|
 |Pablo José Herrera Rivera|p.riverah@uniandes.edu.co|
 
-## Metodología de trabajo:
+## Metodología de trabajo
 
 **Frecuencia de reuniones:** tres veces por semana.<br/>
 **Día(s):** lunes, miércoles y viernes.<br/>
 **Hora(s):** 7:30 pm<br/>
 **Lugar:** Virtual a través de Microsoft Teams.
 
-## Acuerdos de equipo:
+## Acuerdos de equipo
 
 * Informar cuando se tiene un bloqueo, para encontrar una solución de forma temprana entre todos los integrantes del equipo.
 * Informar si no puede asistir a las reuniones estipuladas por el equipo.
@@ -27,7 +27,7 @@
 * Distribuir de forma equitativa entre los integrantes del equipo los trabajos de la semana.
 * Cada feature asignado a una persona debe incluir pruebas unitarias antes de ser considerado completo. 
 
-## Evidencias reuniones lunes:
+## Evidencias reuniones lunes
 
 ### Semana 1:
 ### Semana 2:
