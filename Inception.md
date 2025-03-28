@@ -1,9 +1,4 @@
-# Evidencias de reuniones día lunes
-
-- Semana 1: 
-- Semana 2: 
-
-# Backlog de producto
+### Backlog de producto
 
 [Link Tablero](https://github.com/users/privera2505/projects/1/views/1)
 
