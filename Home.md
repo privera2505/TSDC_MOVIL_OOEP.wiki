@@ -1,1 +1,39 @@
-Welcome to the TSDC_MOVIL_OOEP wiki!
+**Universidad de los Andes**<br/>
+**Departamento de Ingeniería de Sistemas y Computación**<br/>
+**Maestría en Ingeniería de Software**<br/>
+**Ingeniería de Software para Aplicaciones Móviles**
+
+## Integrantes:
+
+|Nombres|Correo Uniandes|
+|---|---|
+|Edwin Cruz Silva|e.cruzs@uniandes.edu.co|
+|Omar Andrés Folleco Moncayo|oa.folleco41@uniandes.edu.co|
+|Omar Andrés Pava Perez|o.pava@uniandes.edu.co|
+|Pablo José Herrera Rivera|p.riverah@uniandes.edu.co|
+
+## Metodología de trabajo:
+
+**Frecuencia de reuniones:** tres veces por semana.<br/>
+**Día(s):** lunes, miércoles y viernes.<br/>
+**Hora(s):** 7:30 pm<br/>
+**Lugar:** Virtual a través de Microsoft Teams.
+
+## Acuerdos de equipo:
+
+* Informar cuando se tiene un bloqueo, para encontrar una solución de forma temprana entre todos los integrantes del equipo.
+* Informar si no puede asistir a las reuniones estipuladas por el equipo.
+* Planificar en la primera reunión de la semana las actividades que se ejecutarán durante la semana, asignando responsables.
+* Distribuir de forma equitativa entre los integrantes del equipo los trabajos de la semana.
+* Cada feature asignado a una persona debe incluir pruebas unitarias antes de ser considerado completo. 
+
+## Evidencias reuniones lunes:
+
+### Semana 1:
+### Semana 2:
+### Semana 3:
+### Semana 4:
+### Semana 5:
+### Semana 6:
+### Semana 7:
+### Semana 8:
