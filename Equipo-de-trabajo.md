@@ -1,31 +1,39 @@
-# Franja horaria de reuniones
+**Universidad de los Andes**
+**Departamento de Ingeniería de Sistemas y Computación**
+**Maestría en Ingeniería de Software**
+**Ingeniería de Software para Aplicaciones Móviles**
 
-Frecuencia de reuniones: tres veces por semana.
-Día(s): lunes, miércoles y viernes.
-Hora(s): 7:30 pm
-Lugar: Virtual a través de Microsoft Teams
+## Integrantes:
 
-# Acuerdos de equipo
+|Nombres|Correo Uniandes|
+|---|---|
+|Edwin Cruz Silva|e.cruzs@uniandes.edu.co|
+|Omar Andrés Folleco Moncayo|oa.folleco41@uniandes.edu.co|
+|Omar Andrés Pava Perez|o.pava@uniandes.edu.co|
+|Pablo José Herrera Rivera|p.riverah@uniandes.edu.co|
+
+## Metodología de trabajo:
+
+**Frecuencia de reuniones:** tres veces por semana.
+**Día(s):** lunes, miércoles y viernes.
+**Hora(s):** 7:30 pm
+**Lugar:** Virtual a través de Microsoft Teams.
+
+## Acuerdos de equipo:
 
 * Informar cuando se tiene un bloqueo, para encontrar una solución de forma temprana entre todos los integrantes del equipo.
-* Informar si no puede asistir a las reuniones estipuladas por el equipo
+* Informar si no puede asistir a las reuniones estipuladas por el equipo.
 * Planificar en la primera reunión de la semana las actividades que se ejecutarán durante la semana, asignando responsables.
 * Distribuir de forma equitativa entre los integrantes del equipo los trabajos de la semana.
 * Cada feature asignado a una persona debe incluir pruebas unitarias antes de ser considerado completo. 
 
-# Reuniones Lunes
-## Semana 1
+## Evidencias reuniones lunes:
 
-## Semana 2
-
-## Semana 3
-
-## Semana 4
-
-## Semana 5
-
-## Semana 6
-
-## Semana 7
-
-## Semana 8
+### Semana 1:
+### Semana 2:
+### Semana 3:
+### Semana 4:
+### Semana 5:
+### Semana 6:
+### Semana 7:
+### Semana 8:
