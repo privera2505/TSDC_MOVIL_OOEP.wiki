@@ -1,9 +1,14 @@
+# Evidencias de reuniones día lunes
+
+- Semana 1: 
+- Semana 2: 
+
 # Backlog de producto
 
 [Link Tablero](https://github.com/users/privera2505/projects/1/views/1)
 
-| Id    | Nombre                                        | Resumen                                                                                    |
-|-------|-----------------------------------------------|----------------------------------------------------------------------------------------------|
+|Id|Nombre|Resumen|PHU|Tarea|Sprint|
+|---|---|---|---|---|---|
 | HU01  | Consultar catálogo de álbumes                | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
 | HU02  | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |
 | HU03  | Consultar el listado de artistas              | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |
