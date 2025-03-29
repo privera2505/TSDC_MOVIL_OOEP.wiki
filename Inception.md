@@ -4,7 +4,7 @@
 
 |Id|Nombre|Resumen|PHU|Tarea|Sprint|
 |---|---|---|---|---|---|
-|HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan||Tarea 1||
+|HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan||[HU01-01](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/1)||
 |||||Tarea 2||
 |||||Tarea 3||
 |HU02|Consultar la información detallada de un álbum|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él||||
