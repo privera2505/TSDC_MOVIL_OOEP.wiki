@@ -22,5 +22,9 @@
 ||||5|[HU013-01](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/3)|3|
 ||||5|[HU013-02](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/20)|3|
 ||||5|[HU013-03](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/21)|3|
-||||5|[HU013-04](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/23)|3|
+||||5|[HU013-04](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/22)|3|
 |HU14|Agregar un premio a un artista|Como coleccionista quiero agregar un premio a un artista para actualizar su información||||
+||||5|[HU014-01](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/23)|3|
+||||5|[HU014-02](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/24)|3|
+||||5|[HU014-03](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/25)|3|
+||||5|[HU014-04](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/26)|3|
