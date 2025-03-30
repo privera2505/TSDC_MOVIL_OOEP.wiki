@@ -13,6 +13,10 @@
 |HU03|Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan||||
 |HU04|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él||||
 |HU05|Consultar listado de coleccionistas|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese||||
+||||5|[HU05-01](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/16)|2|
+||||5|[HU05-01](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/17)|2|
 |HU06|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales||||
+||||5|[HU06-01](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/18)|2|
+||||5|[HU06-02](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/19)|2|
 |HU13|Crear premios|Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas||||
 |HU14|Agregar un premio a un artista|Como coleccionista quiero agregar un premio a un artista para actualizar su información||||
