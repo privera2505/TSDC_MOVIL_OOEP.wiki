@@ -10,7 +10,10 @@
 |HU02|Consultar la información detallada de un álbum|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él|5|[HU02-01](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/12)|1|
 ||||5|[HU02-02](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/13)|1|
 ||||5|[HU02-03](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/14)|1|
-|HU03|Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan||||
+|HU03|Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan|5|(HU03 - Task 1)[https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/27]|1|
+||||5|(HU03 - Task 2)[https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/28]|1|
+||||5|(HU03 - Task 3)[https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/29]|1|
+||||5|(HU03 - Task 4)[https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/30]|1|
 |HU04|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él||||
 |[HU05](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/6)|Consultar listado de coleccionistas|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese||||
 ||||5|[HU05-01](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/16)|2|
