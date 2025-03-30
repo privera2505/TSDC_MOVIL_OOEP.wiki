@@ -1,6 +1,6 @@
 ## Backlog de producto
 
-[Link Tablero](https://github.com/users/privera2505/projects/1/views/1)
+[Link Tablero](https://github.com/users/privera2505/projects/1/views/1)<br/>
 [Link Prototipo Figma](https://www.figma.com/design/pwhJmhT534Bbuu5H7PWuW5/Vinilos)
 
 |Id|Nombre|Resumen|PHU|Tarea|Sprint|
