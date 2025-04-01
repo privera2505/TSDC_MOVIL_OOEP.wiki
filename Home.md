@@ -30,7 +30,7 @@
 ## Evidencias reuniones lunes
 
 * Semana 1: [Ver acta semana 1](https://drive.google.com/file/d/1M9C3AkH7pxJnIfRTlQXGMNeMwCMiGuNe/view?usp=sharing)
-* Semana 2:
+* Semana 2: [Ver acta semana 2](https://drive.google.com/file/d/1t_-2YifI3gfdT_L1Ng-XNxUoeq0Oykop/view?usp=sharing)
 * Semana 3:
 * Semana 4:
 * Semana 5:
