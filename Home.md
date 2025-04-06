@@ -1,7 +1,7 @@
 **Universidad de los Andes**<br/>
 **Departamento de Ingeniería de Sistemas y Computación**<br/>
 **Maestría en Ingeniería de Software**<br/>
-**Desarrollo de software en la nube**
+**Ingeniería de Software para Aplicaciones Móviles**
 
 ## Integrantes
 
