@@ -3,7 +3,7 @@
 * [Link Tablero](https://github.com/users/privera2505/projects/1/views/1)<br/>
 * [Link Prototipo Figma](https://www.figma.com/design/pwhJmhT534Bbuu5H7PWuW5/Vinilos)
 
-||Id|Nombre|Resumen|PHU|Link Tareas|Sprint|
+|Tipo|Id|Nombre|Resumen|PHU|Link Tareas|Sprint|
 |---|---|---|---|---|---|---|
 |HU|HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. Se implementara en la pantalla de album|5|||
 |Tarea|HU01-01|Crear tarjeta de álbum|Creación de la tarjeta para cada uno de los álbum|5|[HU01-01](https://github.com/privera2505/TSDC_MOVIL_OOEP/issues/1)|1|
