@@ -1,7 +1,7 @@
 # Backlog de producto
 
 * [Link Tablero](https://github.com/users/privera2505/projects/1/views/1)<br/>
-* [Link Prototipo Figma](https://www.figma.com/design/pwhJmhT534Bbuu5H7PWuW5/Vinilos)
+* [Link Prototipo Nevegable Figma](https://www.figma.com/proto/pwhJmhT534Bbuu5H7PWuW5/Vinilos?node-id=122-16&p=f&t=ErONlDrorife0gp1-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=88%3A14&show-proto-sidebar=1)
 
 |Tipo|Id|Nombre|Resumen|PHU|Link Tareas|Sprint|
 |---|---|---|---|---|---|---|
