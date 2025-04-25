@@ -23,3 +23,9 @@
 ## Estrategia de pruebas
 
 - [Estrategia](https://docs.google.com/document/d/1hdzz6i_fkYGcciiovPCyvJlfqi9A0tqM/edit)
+
+## Retrospectiva Inception
+
+![Retrospectiva - Movil - Frame 1](https://github.com/user-attachments/assets/9f565671-f219-4b45-a604-a7ea7e3e9aaf)
+
+- [Tablero retrospectiva](https://miro.com/app/board/uXjVIF3ibys=/?share_link_id=266460488006)
