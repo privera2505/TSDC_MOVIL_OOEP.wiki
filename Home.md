@@ -34,6 +34,6 @@
 * Semana 3: [Ver acta semana 3](https://drive.google.com/file/d/12leL6kRffwVNMlcy44NsfbbdIhNSEofA/view?usp=sharing)
 * Semana 4: [Ver acta semana 4](https://drive.google.com/file/d/19oTP07jxSIyzfVDhzPWSomP7AovT-vfk/view?usp=sharing)
 * Semana 5: [Ver acta semana 5](https://drive.google.com/file/d/19hunLFUmGq9--rltDWl8x9ggZYEt8DAV/view?usp=sharing)
-* Semana 6:
+* Semana 6: [Ver acta semana 6](https://drive.google.com/file/d/1KIFTtw4fq-zSTyLLVlIJucwkWFdFFhGD/view?usp=sharing)
 * Semana 7:
 * Semana 8:
