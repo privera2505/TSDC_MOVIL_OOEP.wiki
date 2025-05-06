@@ -22,7 +22,7 @@
 
 ## Estrategia de pruebas
 
-- [Estrategia](https://docs.google.com/document/d/1hdzz6i_fkYGcciiovPCyvJlfqi9A0tqM/edit)
+- [Estrategia](https://docs.google.com/document/d/1wCbXwYll5YlUlBj6UDtJOGkUsACY57r5/edit?usp=sharing&ouid=102525886413869954115&rtpof=true&sd=true)
 
 ## Retrospectiva Inception
 ![Retrospectiva - Móvil - W5](https://github.com/user-attachments/assets/b13ed53d-a539-480d-91ec-636dea30fd6a)
