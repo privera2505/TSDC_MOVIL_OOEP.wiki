@@ -39,6 +39,7 @@
 
 ### Reflexión 
 Al observar el burndown chart correspondiente a este sprint, se puede apreciar que la velocidad del equipo se mantuvo alineada con la velocidad esperada, lo cual es un claro indicio de una planificación adecuada y de un compromiso sostenido por parte de todos los miembros del equipo. Esta consistencia en el ritmo de trabajo no solo refleja una buena capacidad de estimación y ejecución, sino también una comunicación fluida y una gestión efectiva de los impedimentos que pudieron haberse presentado.
+Además, es importante mencionar que todas las historias de usuario previstas para el sprint 1 se cumplieron, lo que representa un avance tangible en el producto que se esta desarrollando y una buena planificación de la capacidad del equipo. 
 
 </details>
 
