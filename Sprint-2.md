@@ -186,3 +186,44 @@ Evitar el bloqueo del hilo principal al realizar llamadas de red, garantizando u
 
 </details>
 
+# Buenas prácticas para consumo de memoria
+<details>
+    <summary>Acciones desarrolladas para optimizar el consumo de memoria</summary>
+
+**Objetivo**  
+Optimizar la app **Vinilos** integrando una capa de persistencia local mediante **Room**, sincronizada con datos obtenidos desde la API REST (Retrofit), usando una arquitectura limpia y moderna soportada por **Hilt** para la inyección de dependencias.
+
+## Cambios Realizados
+
+###  1. Integración de Room para almacenamiento local
+- Se crearon entidades
+- Se implementaron DAOs con métodos de acceso a datos.
+- Se crearon clases de relación
+
+
+![image](https://github.com/user-attachments/assets/cd8ad6cc-e5dc-4fd3-b25e-0f7e9e757bca)
+
+###  2. Separación de capas con Clean Architecture
+- Se definieron las capas: `data`, `domain` y `presentation`.
+- Se agregaron mappers para convertir datos entre capas.
+- Se creo base de datos local
+
+![image](https://github.com/user-attachments/assets/3d957939-fa14-4d40-bae5-10fbd31fb225)
+
+###  3. Sincronización cache–API en `AlbumRepository`
+- Se implementa estrategia "cache first, network fallback":
+- Se usa Room si hay datos locales.
+- Se consulta la API solo si es necesario, luego cachea.
+
+![image](https://github.com/user-attachments/assets/432de607-22bd-404e-951e-ff47334690e4)
+
+
+## Beneficios Obtenidos
+
+| Rendimiento          | Menor tiempo de carga al evitar llamadas innecesarias a la red. |
+
+| Modo offline         | Soporte a uso sin conexión.                                     |
+
+| Mantenibilidad       | Código modular y fácil de testear.                              |
+
+| Uso eficiente de red | Reducción de consumo de datos.                                  |
