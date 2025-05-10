@@ -94,3 +94,83 @@ Adjunto a este informe encontrará capturas de pantalla que muestran:
 
 
 </details>
+
+# Prevención de ANR's
+<details>
+    <summary>Acciones desarrolladas para evitar ANR's</summary>
+
+## Análisis de ANR con Firebase Test Lab
+
+**Objetivo**  
+Utilizar Firebase Test Lab para detectar y prevenir errores de **ANR** (Application Not Responding) en la aplicación móvil.
+
+---
+
+### Herramienta empleada  
+- **Firebase Test Lab**: plataforma de pruebas automatizadas que permite subir la APK y ejecutar tests en dispositivos reales y emuladores.
+
+---
+
+### Metodología  
+1. Se carga el **APK** en Test Lab.  
+2. Se ejecutan pruebas **Robo** e **instrumentadas** para cubrir todos los flujos de uso.  
+3. Se analizan los informes generados para identificar posibles ANR y cuellos de botella.
+
+---
+
+### Resultados obtenidos  
+Firebase Test Lab produce los siguientes artefactos por ejecución:
+
+- **Gráfico de rastreo**  
+- **Problemas encontrados** durante las pruebas (excepciones, errores críticos)  
+- **Registros (logs)** detallados de la ejecución  
+- **Capturas de pantalla** de los distintos flujos  
+- **Videos** de interacción generados por el “Ripper”  
+- **Métricas de rendimiento** (CPU, memoria, tiempos de respuesta)  
+- **Puntos de mejora en accesibilidad**, con recomendaciones para optimizar la experiencia de usuarios con necesidades especiales  
+
+---
+
+### Beneficios clave  
+- Prevención temprana de ANR antes de la publicación.  
+- Detección automática de regresiones en flujos críticos.  
+- Artefactos visuales y métricos que facilitan la corrección y la mejora continua.
+
+## Estrategia de consumo concurrente con Kotlin Coroutines
+
+**Objetivo**  
+Evitar el bloqueo del hilo principal al realizar llamadas de red, garantizando una interfaz fluida y libre de ANR.
+
+---
+
+### Implementación
+
+1. **Scope ligado al ciclo de vida**  
+   - Se utiliza `viewModelScope` (o `lifecycleScope` en Activities/Fragments) para lanzar corrutinas que se cancelan automáticamente cuando el componente se destruye:
+     ```kotlin
+     viewModelScope.launch {
+         // Trabajo en segundo plano
+     }
+     ```
+
+2. **Dispatcher especializado para E/S**  
+   - Todas las operaciones de red se ejecutan en `Dispatchers.IO`, optimizado para llamadas de entrada/salida:
+     ```kotlin
+     viewModelScope.launch(Dispatchers.IO) {
+         val resultado = apiService.fetchData()
+         // Procesamiento de la respuesta
+     }
+     ```
+   - Con este enfoque, el hilo principal permanece libre y no se bloquea durante la ejecución de la petición.
+
+---
+
+### Beneficios
+
+- **UI reactiva**: el hilo principal nunca se ve comprometido, evitando ANR y manteniendo transiciones y animaciones fluidas.  
+- **Manejo automático de cancelaciones**: al usar `viewModelScope`, las corrutinas se cancelan cuando el ViewModel deja de existir, previniendo fugas de memoria.  
+- **Simplicidad y claridad**: separar el contexto de ejecución (`Dispatcher.IO`) del hilo de presentación (`Dispatcher.Main`) facilita la lectura y el mantenimiento del código.  
+
+
+</details>
+
