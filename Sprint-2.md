@@ -33,3 +33,55 @@
 
 ### Burndown chart (Velocidad)
 ![image](https://github.com/user-attachments/assets/2dfd92ed-a161-4795-ab05-843b89052395)
+
+# Micro optimizaciones
+<details>
+    <summary>Detalle Micro optimizaciones realizadas</summary>
+
+## Resumen de cambios realizados
+Se eliminaron todas las líneas de importación no utilizadas y el código comentado en diferentes clases del proyecto, con el fin de mejorar la legibilidad y reducir el “ruido” en el código base.
+
+### Herramienta y metodología empleadas
+
+- SonarLint: se utilizó esta extensión IDE para escanear de forma continua cada archivo del proyecto.
+
+- Categorías de impacto: SonarLint clasifica sus recomendaciones en grupos según su criticidad y tipo de mejora (calidad de código, mantenibilidad, etc.).
+
+### Alcance e impacto
+
+* Archivos analizados: 6 archivos principales fueron afectados por las recomendaciones.
+
+* Cambios aplicados: un total de 21 modificaciones sugeridas por SonarLint, abarcando:
+
+- Eliminación de imports innecesarios.
+
+- Limpieza de secciones de código comentado.
+
+- Ajustes de formato y estructura para cumplir con estándares de estilo.
+
+### Revisión adicional de concurrencia
+Se evaluó la implementación de hilos múltiples en el consumo de datos desde la API, para garantizar que:
+
+- El hilo principal de ejecución permanezca desbloqueado.
+
+- Se ofrezca una experiencia de usuario más fluida y reactiva.
+
+### Artefactos de soporte
+Adjunto a este informe encontrará capturas de pantalla que muestran:
+
+- Las recomendaciones detalladas de SonarLint.
+
+![image](https://github.com/user-attachments/assets/47a700cf-65a1-4d21-bb8c-a4e20ad35518)
+
+![image](https://github.com/user-attachments/assets/2d785985-6769-45f0-b0d8-54154924a01e)
+
+![image](https://github.com/user-attachments/assets/c74279d0-1671-4f2b-a6e3-8793d3b7d52d)
+
+![image](https://github.com/user-attachments/assets/931c6b1b-692c-4bf2-9b8c-4f3e1e529b9d)
+
+![image](https://github.com/user-attachments/assets/f7d243ce-fd00-4f7b-93a4-4280bcf7df26)
+
+![image](https://github.com/user-attachments/assets/123ee42b-ff40-48b0-9dfc-fc2241e71a5e)
+
+
+</details>
