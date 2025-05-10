@@ -199,7 +199,7 @@ Optimizar la app **Vinilos** integrando una capa de persistencia local mediante 
 - Se crearon entidades
 - Se implementaron DAOs con métodos de acceso a datos.
 - Se crearon clases de relación
-
+- Se creo base de datos local
 
 ![image](https://github.com/user-attachments/assets/cd8ad6cc-e5dc-4fd3-b25e-0f7e9e757bca)
 
@@ -207,14 +207,13 @@ Optimizar la app **Vinilos** integrando una capa de persistencia local mediante 
 - Se definieron las capas: `data`, `domain` y `presentation`.
 - Se agregaron mappers para convertir datos entre capas.
 
+![image](https://github.com/user-attachments/assets/dfc5eabb-ea17-46e4-a67f-0702720824b4)
 
 
 ###  3. Sincronización cache–API 
 - Se implementa estrategia "cache first, network fallback":
 - Se usa Room si hay datos locales.
-- Se creo base de datos local
 - Se consulta la API solo si es necesario, luego cachea.
-
 
 ![image](https://github.com/user-attachments/assets/432de607-22bd-404e-951e-ff47334690e4)
 
