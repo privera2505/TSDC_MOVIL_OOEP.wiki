@@ -190,7 +190,7 @@ Evitar el bloqueo del hilo principal al realizar llamadas de red, garantizando u
 <details>
     <summary>Acciones desarrolladas para optimizar el consumo de memoria</summary>
 
-**Objetivo**  
+## **Objetivo**  
 Optimizar la app **Vinilos** integrando una capa de persistencia local mediante **Room**, sincronizada con datos obtenidos desde la API REST (Retrofit), usando una arquitectura limpia y moderna soportada por **Hilt** para la inyección de dependencias.
 
 ## Cambios Realizados
@@ -227,3 +227,5 @@ Optimizar la app **Vinilos** integrando una capa de persistencia local mediante 
 | Mantenibilidad       | Código modular y fácil de testear.                              |
 
 | Uso eficiente de red | Reducción de consumo de datos.                                  |
+
+</details>
