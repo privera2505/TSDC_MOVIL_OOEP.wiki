@@ -136,6 +136,18 @@ Firebase Test Lab produce los siguientes artefactos por ejecución:
 - Detección automática de regresiones en flujos críticos.  
 - Artefactos visuales y métricos que facilitan la corrección y la mejora continua.
 
+![image](https://github.com/user-attachments/assets/2d19e0c9-9e93-4957-b252-9e4e5eaa5860)
+
+![image](https://github.com/user-attachments/assets/6a15472a-846c-4905-a92d-54110a54e45c)
+
+https://github.com/user-attachments/assets/c575f8c3-2fd7-4977-9154-4f532d5a7db5
+
+![image](https://github.com/user-attachments/assets/2dcdc96e-5d5a-451e-bf43-2348ed91e577)
+
+![image](https://github.com/user-attachments/assets/f1a471fc-1772-4386-a8f2-43aa6864e7f6)
+
+
+
 ## Estrategia de consumo concurrente con Kotlin Coroutines
 
 **Objetivo**  
