@@ -28,3 +28,5 @@
 ![Retrospectiva - Móvil - W5](https://github.com/user-attachments/assets/b13ed53d-a539-480d-91ec-636dea30fd6a)
 
 - [Tablero retrospectiva](https://miro.com/app/board/uXjVI81F0Zo=/)
+
+## Retrospectiva estimación Sprint #1
