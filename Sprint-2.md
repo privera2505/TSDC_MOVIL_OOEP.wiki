@@ -206,14 +206,15 @@ Optimizar la app **Vinilos** integrando una capa de persistencia local mediante 
 ###  2. Separación de capas con Clean Architecture
 - Se definieron las capas: `data`, `domain` y `presentation`.
 - Se agregaron mappers para convertir datos entre capas.
-- Se creo base de datos local
 
-![image](https://github.com/user-attachments/assets/3d957939-fa14-4d40-bae5-10fbd31fb225)
 
-###  3. Sincronización cache–API en `AlbumRepository`
+
+###  3. Sincronización cache–API 
 - Se implementa estrategia "cache first, network fallback":
 - Se usa Room si hay datos locales.
+- Se creo base de datos local
 - Se consulta la API solo si es necesario, luego cachea.
+
 
 ![image](https://github.com/user-attachments/assets/432de607-22bd-404e-951e-ff47334690e4)
 
