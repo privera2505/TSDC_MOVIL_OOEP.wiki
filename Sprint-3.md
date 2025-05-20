@@ -18,7 +18,7 @@
 
 ### Diagrama de paquetes
 
-![Paquetes](https://github.com/user-attachments/assets/60ec3153-8b1a-41c2-a1f3-4c757ddb6b07)
+![Arquitectura Apps - Diagrama de paquetes (2)](https://github.com/user-attachments/assets/f05bab72-ce7b-4591-98fa-66123c186bc0)
 
 ## Estrategia de pruebas
 
