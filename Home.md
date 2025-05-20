@@ -36,4 +36,4 @@
 * Semana 5: [Ver acta semana 5](https://drive.google.com/file/d/19hunLFUmGq9--rltDWl8x9ggZYEt8DAV/view?usp=sharing)
 * Semana 6: [Ver acta semana 6](https://drive.google.com/file/d/1KIFTtw4fq-zSTyLLVlIJucwkWFdFFhGD/view?usp=sharing)
 * Semana 7: [Ver acta semana 7](https://drive.google.com/file/d/1o22jc3TFGS9kzrBIadvi4a3dpkHM1_Z_/view?usp=sharing)
-* Semana 8: [Ver acta semana 8](https://github.com/user-attachments/files/20320371/Acta.Semana.8.-.Apps.pdf)
+* Semana 8: [Ver acta semana 8](https://drive.google.com/file/d/1PCEeAbIq2wmJDNZdRSMVhE0knEdLqBvW/view?usp=sharing)
