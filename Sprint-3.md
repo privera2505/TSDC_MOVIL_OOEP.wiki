@@ -10,7 +10,7 @@
 
 ### Diagrama de clases
 
-![Clases](https://github.com/user-attachments/assets/13a76ce0-d059-4940-bef4-b2dfe52d780f)
+![Arquitectura Apps - Diagrama de clases (2)](https://github.com/user-attachments/assets/4c48dda3-1716-4c6b-8419-c34e971ae97a)
 
 ### Diagrama de componentes
 
