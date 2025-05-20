@@ -14,7 +14,7 @@
 
 ### Diagrama de componentes
 
-![Componentes](https://github.com/user-attachments/assets/c4ac9d4c-f87f-417b-8579-b54ac2b8c891)
+![Arquitectura Apps - Diagrama de componentes](https://github.com/user-attachments/assets/b3c3d549-ad9f-4127-b811-12a351de88c2)
 
 ### Diagrama de paquetes
 
