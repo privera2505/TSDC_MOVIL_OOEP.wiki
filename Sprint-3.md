@@ -255,3 +255,28 @@ Evitar el bloqueo del hilo principal al realizar llamadas de red, garantizando u
 
 
 </details>
+
+<details>
+    <summary>Acciones desarrolladas para mejorar accesibilidad</summary>
+
+## Buenas Prácticas Implementadas
+
+### 1. Altura mínima táctil de los elementos interactivos
+- **Descripción**: Se aseguró que todos los elementos interactivos como botones, campos de texto y selectores tengan una altura mínima de **48dp**, según lo recomendado por las pautas de accesibilidad de Android.
+- **Beneficio**: Esto mejora la experiencia de usuarios con movilidad reducida o dificultades para interactuar con pantallas táctiles, facilitando su manipulación sin errores.
+
+---
+
+### 2. Contraste adecuado de colores
+- **Descripción**: Se garantizó que todos los textos y elementos visuales tengan un **contraste mínimo de 3:1** respecto al fondo, especialmente para textos pequeños y elementos importantes.
+- **Beneficio**: Asegura la legibilidad para personas con baja visión o deficiencias visuales como el daltonismo, mejorando la comprensión del contenido.
+
+---
+
+### 3. Uso de descripciones de contenido (`contentDescription`)
+- **Descripción**: Todos los elementos visuales no textuales, como íconos, imágenes decorativas y botones, cuentan con un atributo `contentDescription`.
+- **Beneficio**: Permite que lectores de pantalla describan adecuadamente los elementos, brindando contexto a usuarios con discapacidad visual.
+
+---
+
+</details>
