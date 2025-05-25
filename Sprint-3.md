@@ -43,3 +43,45 @@ Al observar el burndown chart correspondiente a este sprint, se puede apreciar q
 Además, es importante mencionar que todas las historias de usuario previstas para el sprint 1 se cumplieron, lo que representa un avance tangible en el producto que se esta desarrollando y una buena planificación de la capacidad del equipo. 
 
 </details>
+
+</details>
+
+# Micro optimizaciones
+<details>
+    <summary>Detalle Micro optimizaciones realizadas</summary>
+
+## Resumen de cambios realizados
+Se eliminaron todas las líneas de importación no utilizadas y el código comentado en diferentes clases del proyecto, con el fin de mejorar la legibilidad y reducir el “ruido” en el código base.
+
+### Herramienta y metodología empleadas
+
+- SonarLint: se utilizó esta extensión IDE para escanear de forma continua cada archivo del proyecto.
+
+- Categorías de impacto: SonarLint clasifica sus recomendaciones en grupos según su criticidad y tipo de mejora (calidad de código, mantenibilidad, etc.).
+
+### Alcance e impacto
+
+* Archivos analizados: 5 archivos principales fueron afectados por las recomendaciones.
+
+* Cambios aplicados: un total de 12 modificaciones sugeridas por SonarLint, abarcando:
+
+- Eliminación de imports innecesarios.
+
+- Limpieza de secciones de código comentado.
+
+### Revisión adicional de concurrencia
+Se evaluó la implementación de hilos múltiples en el consumo de datos desde la API, para garantizar que:
+
+- El hilo principal de ejecución permanezca desbloqueado.
+
+- Se ofrezca una experiencia de usuario más fluida y reactiva.
+
+### Artefactos de soporte
+Adjunto a este informe encontrará capturas de pantalla que muestran:
+
+- Las recomendaciones detalladas de SonarLint.
+
+![image](https://github.com/user-attachments/assets/ea0be02a-e4fd-420d-9f91-6f87555e712a)
+
+
+</details>
