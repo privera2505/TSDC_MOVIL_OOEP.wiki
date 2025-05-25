@@ -30,10 +30,10 @@
 
 - [Tablero retrospectiva](https://miro.com/app/board/uXjVI25ekq0=/)
 
-## Retrospectiva estimación Sprint #1
+## Retrospectiva estimación Sprint #2
 
 <details>
-<summary>Retrospectiva Sprint #1</summary>
+<summary>Retrospectiva Sprint #2</summary>
 
 ### Burndown chart (Velocidad)
 ![image](https://github.com/user-attachments/assets/2dfd92ed-a161-4795-ab05-843b89052395)
