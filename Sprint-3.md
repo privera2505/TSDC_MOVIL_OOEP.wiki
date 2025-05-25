@@ -85,3 +85,9 @@ Adjunto a este informe encontrará capturas de pantalla que muestran:
 
 
 </details>
+
+<details>
+    <summary>Perfilamiento de la aplicación</summary>
+
+
+</details>
