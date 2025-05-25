@@ -36,7 +36,7 @@
 <summary>Retrospectiva Sprint #2</summary>
 
 ### Burndown chart (Velocidad)
-![image](https://github.com/user-attachments/assets/2dfd92ed-a161-4795-ab05-843b89052395)
+![image](https://github.com/user-attachments/assets/8031ec6f-aa21-446d-a39c-b123a7d7a4a5)
 
 ### Reflexión 
 Al observar el burndown chart correspondiente a este sprint, se puede apreciar que la velocidad del equipo se mantuvo alineada con la velocidad esperada, lo cual es un claro indicio de una planificación adecuada y de un compromiso sostenido por parte de todos los miembros del equipo. Esta consistencia en el ritmo de trabajo no solo refleja una buena capacidad de estimación y ejecución, sino también una comunicación fluida y una gestión efectiva de los impedimentos que pudieron haberse presentado.
