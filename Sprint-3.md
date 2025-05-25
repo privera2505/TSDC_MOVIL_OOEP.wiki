@@ -158,7 +158,7 @@ Optimizar la app **Vinilos** integrando una capa de persistencia local mediante 
 
 </details>
 
-# Prevención de ANR's
+# Prevención de ANR's y mejorar accesibilidad
 <details>
     <summary>Acciones desarrolladas para evitar ANR's</summary>
 
