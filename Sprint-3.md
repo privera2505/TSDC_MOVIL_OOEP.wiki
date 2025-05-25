@@ -88,6 +88,28 @@ Adjunto a este informe encontrará capturas de pantalla que muestran:
 
 <details>
     <summary>Perfilamiento de la aplicación</summary>
+Funcionalidades que se incluyeron en el perfilamiento:
+- Consultar catálogo de álbumes: Ver lista de álbumes disponibles
+- Consultar información de un álbum: Ver detalles de un álbum específico 
+- Consultar catálogo de artistas: Ver lista de artistas disponibles   
+- Consultar información de un artista: Ver detalle de un artista           
+- Consultar catálogo de coleccionistas: Ver lista de coleccionistas         
+- Consultar información de un coleccionista: Ver detalle de un coleccionista     
+- Consultar catálogo de premios: Ver lista de premios                
+- Agregar un premio a un artista: sociar un premio a un artista
 
+Se adjuntan las evidencias de perfilamiento de la aplicación donde se evidencian varios factores durante la ejecución de la aplicación.
+Perfilamiento sin caché:
+![Sin Cache](https://github.com/user-attachments/assets/72d158c9-eac3-4c02-8e0f-b9e59c206644)
+
+En esta imagen se puede evidenciar que los picos verdes en CPU son un poco más altos en cada una de las interacciones marcadas de color rosa en la parte superior de la gráfica con un circulo. 
+
+Una vez inicia el caché el consumo se evidencia mucho más bajo en las tareas ejecutadas por la aplicación siguiendo un flujo similar al de la primera gráfica.
+
+![Con cache](https://github.com/user-attachments/assets/5108d678-05b5-4ccc-825a-01a006c68ef2)
+
+Las sombras grises detrás de la ejecución de aplicación hace referencia a otros procesos del dispositivo mientras se realiza la ejecución de la aplicación. La línea discontinua al 50 % marca un umbral visual: todos los picos de CPU siguen por debajo de él, lo que indica que la aplicación no está saturando la CPU principal.
+
+En cuanto al consumo de memoria, tendencia general la gráfica apilada muestra varios segmentos (Java heap, Native heap, Graphics, Code, otros). Como  punto de liberación a mitad de la captura se ve una caída brusca de ~30 MB: corresponde a una recolección de basura (GC) que liberó objetos en memoria.
 
 </details>
